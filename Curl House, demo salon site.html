@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Curl House, demo salon site</title>
+<meta name="claude:search" content="A demo one-page website for an invented beauty salon called Curl House. It shows services, prices, a discount and opening hours in a rose-coloured responsive layout.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--rose:#8c646a;--blush:#ffc9c9;--bg:#fbf4f3;--ink:#3a272a;--on:#fff}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#211719;--ink:#f6e9ea;--rose:#6e4a51}}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font:17px/1.6 'Nunito Sans',sans-serif;background:var(--bg);color:var(--ink);padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+h1,h2{font-family:'Playfair Display',serif;line-height:1.1}
+nav,section,footer{padding:20px max(20px,calc(50% - 450px))}
+nav{display:flex;flex-wrap:wrap;gap:16px;background:var(--rose);color:var(--on)}nav b{margin-right:auto}
+a{color:inherit}
+.hero{background:var(--rose);color:var(--on);padding-top:60px;padding-bottom:60px;border-bottom:14px solid var(--blush)}
+h1{font-size:clamp(48px,12vw,104px);margin-bottom:16px}
+.btn{display:inline-block;margin-top:24px;padding:12px 24px;background:var(--blush);color:#3a272a;font-weight:700;text-decoration:none}
+h2{font-size:34px;margin:24px 0 12px}
+li{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--rose)}ul{list-style:none;padding:0}
+</style></head><body>
+<nav><b>Curl House</b><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<section class="hero"><h1>Beauty<br>salon</h1><p>Cutting and hair treatment. 50% off your first visit.</p><a class="btn" href="#contact">Book a visit</a></section>
+<section id="services"><h2>Services</h2><ul><li>Haircut <b>$35</b></li><li>Curl styling <b>$40</b></li><li>Hair treatment <b>$50</b></li><li>Colouring <b>$70</b></li></ul></section>
+<section id="about"><h2>About us</h2><p>We are a small salon that looks after all hair types, especially curls. Each visit starts with a short talk about what you want.</p></section>
+<section id="contact"><h2>Contact</h2><p>Monday to Saturday, 9:00 to 19:00<br>12 Example Street<br>hello@example.com</p></section>
+<footer>Demo site. The salon and prices are made up.</footer>
+</body></html>
